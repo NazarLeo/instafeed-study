@@ -146,6 +146,11 @@ export default function Index() {
           >
             Generate a product
           </s-button>
+          <s-link href="/auth/insta/login" target="_blank">
+            <s-button variant="secondary">
+              Connect Instagram
+            </s-button>
+          </s-link>
           {fetcher.data?.product && (
             <s-button
               onClick={() => {
